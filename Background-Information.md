@@ -1,1 +1,1 @@
-d
+To understand 128 bit AES encryption you have to understand the algorithm and the different parts of it. I will provide some links for you to better understand AES and the operations involved.
