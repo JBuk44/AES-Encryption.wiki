@@ -13,7 +13,7 @@ Understand that our messages are hard coded within the verilog file. The ascii v
 
 The algorithm for encrypt and decrypt: [AES algorithm](http://www.codeproject.com/KB/security/SecuringData/AES_structure.png)
 
-After this link you should be able to follow our [verilog file](https://github.com/JBuk44/AES-Encryption/blob/master/AES.v)
+
 
 [Calculations Page 1](http://imgur.com/zXBezlX)
 [Page 2](http://imgur.com/9kSaTo3)
@@ -21,6 +21,8 @@ After this link you should be able to follow our [verilog file](https://github.c
 [Page 4](http://imgur.com/tth84da)
 [Page 5](http://imgur.com/kfJxC6S)
 [Page 6](http://imgur.com/HIxynrB)
+
+After these links you should be able to follow our [Project](https://github.com/JBuk44/AES-Encryption/blob/master/AES.v)
 
 
 
