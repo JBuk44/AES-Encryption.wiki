@@ -10,5 +10,9 @@ Be sure to follow the
 
 Understand that our messages are hard coded within the verilog file. The ascii values can be found here [ascii values for message](http://www.asciitable.com/). Note in our code the commented out code is an alternate message and key.
 
+[Calculations Page 1](http://imgur.com/zXBezlX)
+
+
+
 
 
