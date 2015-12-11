@@ -1,1 +1,1 @@
-lalal
+This project presented many challenges initially
