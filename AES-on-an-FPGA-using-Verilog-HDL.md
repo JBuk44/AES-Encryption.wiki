@@ -1,0 +1,1 @@
+The purpose of this project is to implement Advanced Encryption Standard on a DE2-115 Altera FPGA using Verilog HDL. We used Quartus to implement the verilog to the board.
