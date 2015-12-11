@@ -24,6 +24,8 @@ The algorithm for encrypt and decrypt: [AES algorithm](http://www.codeproject.co
 
 After these links you should be able to follow our [Project](https://github.com/JBuk44/AES-Encryption/blob/master/AES.v)
 
+Project Explanation: [Video](https://drive.google.com/open?id=0B1ReXhQUeHy5RjBTaENudVJPY1E)
+
 
 
 
