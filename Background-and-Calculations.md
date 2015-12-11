@@ -14,6 +14,8 @@ After this link you should be able to follow our [verilog file](https://github.c
 
 Understand that our messages are hard coded within the verilog file. The ascii values can be found here [ascii values for message](http://www.asciitable.com/). Note in our code the commented out code is an alternate message and key.
 
+The algorithm 
+
 [Calculations Page 1](http://imgur.com/zXBezlX)
 [Page 2](http://imgur.com/9kSaTo3)
 [Page 3](http://imgur.com/qW8EIXN)
