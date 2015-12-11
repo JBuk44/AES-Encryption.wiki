@@ -6,8 +6,9 @@ http://www.moserware.com/2009/09/stick-figure-guide-to-advanced.html
 
 After following that link you should be able to follow our .v
 
-Here our some of our calculations. Understand that our message in the image below are hard coded within the verilog file. The ascii values can be found here [ascii values for message](http://www.asciitable.com/). Note in our code the commented out code is an alternate message and key.
+Be sure to follow the 
 
-![](<a href="http://imgur.com/zXBezlX"><img src="http://i.imgur.com/zXBezlX.jpg" title="source: imgur.com" /></a>)
+Understand that our messages are hard coded within the verilog file. The ascii values can be found here [ascii values for message](http://www.asciitable.com/). Note in our code the commented out code is an alternate message and key.
+
 
 
