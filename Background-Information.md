@@ -4,7 +4,7 @@ Here is one of the most simple explanations at how encryption works with a key r
 
 http://www.moserware.com/2009/09/stick-figure-guide-to-advanced.html
 
-After following that link you should be able to follow our 
+After following that link you should be able to follow our [verilog file](https://github.com/JBuk44/AES-Encryption/blob/master/AES.v)
 
 Be sure to follow the 
 
