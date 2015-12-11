@@ -1,1 +1,1 @@
-This project presented many challenges initially
+Our project overall was a success. We were able to encrypt and decrypt through 4 rounds succesfully. The biggest factor in us not reaching our goals of successfully implementing 128 Bit AES through 10 rounds had to do with a timing error.
