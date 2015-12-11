@@ -4,7 +4,7 @@ Here is one of the most simple explanations at how encryption works with a key r
 
 http://www.moserware.com/2009/09/stick-figure-guide-to-advanced.html
 
-Now that you understand 128 Bit AES Encryption. A knowledge of finite state machines(FSM) is crucial in your following our verilog file. Watch this 10 min video if you need some some understanding on FSM's. 
+Now that you understand 128 Bit AES Encryption. A knowledge of finite state machines(FSM) is crucial in your following our verilog file. Watch this 10 min video if you need some ingsight on FSM's. 
 
 [Finite State overview](https://www.youtube.com/watch?v=6abt3Ewkbec)
 
