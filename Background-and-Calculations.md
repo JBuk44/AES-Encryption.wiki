@@ -11,7 +11,7 @@ Now that you understand 128 Bit AES Encryption. A knowledge of finite state mach
 
 Understand that our messages are hard coded within the verilog file. The ascii values can be found here [ascii values for message](http://www.asciitable.com/). Note in our code the commented out code is an alternate message and key.
 
-The algorithm for encrypt and decrypt:[AES algorithm](http://www.codeproject.com/KB/security/SecuringData/AES_structure.png)
+The algorithm for encrypt and decrypt: [AES algorithm](http://www.codeproject.com/KB/security/SecuringData/AES_structure.png)
 
 After this link you should be able to follow our [verilog file](https://github.com/JBuk44/AES-Encryption/blob/master/AES.v)
 
