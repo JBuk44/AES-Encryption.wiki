@@ -4,7 +4,7 @@ Here is one of the most simple explanations at how encryption works with a key r
 
 http://www.moserware.com/2009/09/stick-figure-guide-to-advanced.html
 
-After following that link you should be able to follow our [project](AES-Encryption/AES.v)
+After following that link you should be able to follow our 
 
 Be sure to follow the 
 
